@@ -13,6 +13,11 @@ Here are custom, or just helpful keybindings to know for this config.
 - `<Ctrl-n>` Go to the next item in the completion menu, or trigger completion menu.
 - `<Ctrl-p>` Go to the previous item in the completion menu, or trigger completion menu.
 
+## [gitportal](https://github.com/trevorhauter/gitportal.nvim)
+- `<leader>gp` - Open the current file in your browser.
+- `<leader>gc` - Copy the files current link to your clipboard
+- `<leader>ig` - Requests a git host URL that it can use to open files locally
+
 ## [gitsigns](https://github.com/lewis6991/gitsigns.nvim) 
 For more context, [go to the gitsigns wiki](https://github.com/lewis6991/gitsigns.nvim?tab=readme-ov-file#keymaps)
 - `]c` Next hunk
