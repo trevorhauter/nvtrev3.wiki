@@ -132,3 +132,6 @@ This plugin is a bit weird. Read the README.md for more context
 - `]]` - Next reference
 - `[[` - Prev reference
 - `<leader>N` - Neovim news
+
+##[toggleterm.nvim](https://github.com/akinsho/toggleterm.nvim)
+- `ctrl+g` - opens a terminal right inside neovim!
