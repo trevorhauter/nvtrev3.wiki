@@ -27,10 +27,35 @@ Here are custom, or just helpful keybindings to know for this config.
 - `<leader>gf` - Git log file
 
 #### Grep
-- `<leader>
-- `<leader>
-- `<leader>
-- `<leader>
+- `<leader>sb` - Buffer lines
+- `<leader>sB` - Grep open buffers
+- `<leader>sg` - Grep
+- `<leader>sw` - Grep word
+
+#### Search
+- `<leader>s` - Search registers
+- `<leader>s/` - Search history
+- `<leader>sa` - Search autocommands
+- `<leader>sb` - Search buffer lines
+- `<leader>sc` - Command history
+- `<leader>sC` - Commands
+- `<leader>sd` - Diagnostics
+- `<leader>sD` - Buffer diagnostics
+- `<leader>sh` - Help pages
+- `<leader>sH` - Highlights
+- `<leader>si` - Icons
+- `<leader>sj` - Jumps
+- `<leader>sk` - Keymaps
+- `<leader>sl` - Locations list
+- `<leader>sm` - Search marks
+- `<leader>sM` - Man pages
+- `<leader>sp` - Plugin spec
+- `<leader>sq` - Quickfix list
+- `<leader>sR` - Resume
+- `<leader>su` - Undo history
+- `<leader>uC` - Colorschemes
+
+#### LSP
 - `<leader>
 - `<leader>
 - `<leader>
