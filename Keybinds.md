@@ -1,6 +1,6 @@
 Here are custom, or just helpful keybindings to know for this config.
 
-### [snacks.nvim](https://github.com/folke/snacks.nvim)
+## [snacks.nvim](https://github.com/folke/snacks.nvim)
 #### Project & general navigation
 - `<leader><space>` - Smart find files
 - `<leader>,` - Find buffers
@@ -25,3 +25,8 @@ Here are custom, or just helpful keybindings to know for this config.
 - `<leader>gS` - Git stash
 - `<leader>gd` - Git diff (Hunks)
 - `<leader>gf` - Git log file
+
+#### Grep
+- `<leader>
+- `<leader>
+- `<leader>
