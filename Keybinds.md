@@ -1,5 +1,9 @@
 Here are custom, or just helpful keybindings to know for this config.
 
+## Custom bindings
+- `(visual mode) ctrl j` Move the current selected line(s) down
+- `(visual mode) ctrl k` Move the current selected line(s) up  
+
 ## [snacks.nvim](https://github.com/folke/snacks.nvim)
 #### Project & general navigation
 - `<leader><space>` - Smart find files
