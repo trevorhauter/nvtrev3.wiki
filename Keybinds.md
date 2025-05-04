@@ -1,31 +1,32 @@
 Here are custom, or just helpful keybindings to know for this config.
 
 ## Custom bindings
-- `(visual mode) ctrl j` Move the current selected line(s) down
-- `(visual mode) ctrl k` Move the current selected line(s) up  
-- `<leader>es` Disable eslint and autoformat on save
+- `(visual mode) ctrl j` - Move the current selected line(s) down
+- `(visual mode) ctrl k` - Move the current selected line(s) up  
+- `<leader>es` - Disable eslint and autoformat on save
 
 ## General bindings 
 Regular vim bindings that are lesser known (to me)
-- `dit` Delete the text inside a pair of html tags (TODO: Does this require vim surround?)
-- `zc` Close the fold under the cursor.
-- `zo` Open the fold under the cursor.
-- `zM` Close all folds in the buffer.
-- `zR` Open all folds in the buffer.
-- `[m` Previous method start
-- `[M` Previous method end
-- `J` joins to pieces of text that are highlighted
-- `ctrl-o` in insert mode allows you to do a motion like `ctrl-o + $` in order to quickly get to the end of the line in insert mode. Can obviously be used with many other key bindings.
-- `ctrl-o` in normal mode jumps you back to where you just were
-- `ctrl-i` in normal mode jumps you forward to where you just jumped back from
+- `dit` - Delete the text inside a pair of html tags (TODO: Does this require vim surround?)
+- `zc` - Close the fold under the cursor.
+- `zo` - Open the fold under the cursor.
+- `zM` - Close all folds in the buffer.
+- `zR` - Open all folds in the buffer.
+- `[m` - Previous method start
+- `[M` - Previous method end
+- `J` - joins to pieces of text that are highlighted
+- `ctrl-o` - in insert mode allows you to do a motion like `ctrl-o + $` in order to quickly get to the end of the line in insert mode. Can obviously be used with many other key bindings.
+- `ctrl-o` - in normal mode jumps you back to where you just were
+- `ctrl-i` - in normal mode jumps you forward to where you just jumped back from
+- `#` - Search the current highlighted word in the current buffer
 
 ## [blink](https://github.com/Saghen/blink.cmp)
-- `<Ctrl-y>` Confirms selection.
-- `<Ctrl-e>` Cancel the completion.
-- `<Down>` Navigate to the next item on the list.
-- `<Up>` Navigate to previous item on the list.
-- `<Ctrl-n>` Go to the next item in the completion menu, or trigger completion menu.
-- `<Ctrl-p>` Go to the previous item in the completion menu, or trigger completion menu.
+- `<Ctrl-y>` - Confirms selection.
+- `<Ctrl-e>` - Cancel the completion.
+- `<Down>` - Navigate to the next item on the list.
+- `<Up>` - Navigate to previous item on the list.
+- `<Ctrl-n>` - Go to the next item in the completion menu, or trigger completion menu.
+- `<Ctrl-p>` - Go to the previous item in the completion menu, or trigger completion menu.
 
 ## [gitportal](https://github.com/trevorhauter/gitportal.nvim)
 - `<leader>gp` - Open the current file in your browser.
@@ -62,10 +63,10 @@ For more context, [go to the gitsigns wiki](https://github.com/lewis6991/gitsign
 ## [mini.comment](https://github.com/echasnovski/mini.comment)
 This plugin is a bit weird. Read the README.md for more context
 - `gc` - Toggle comment
-- `gcc` Toggle commont on the current line
+- `gcc` - Toggle commont on the current line
 
 ## [nvim-spectre](https://github.com/nvim-pack/nvim-spectre)
-- `<leader>R` Start a project wide find/replace
+- `<leader>R` - Start a project wide find/replace
 
 ## [nvim-treesitter-context](https://github.com/nvim-treesitter/nvim-treesitter-context)
 - `ctrl-a` - Toggles treesitter contex
