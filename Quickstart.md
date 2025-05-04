@@ -1,5 +1,5 @@
 # Quickstart tutorial for nvtrev3
-DISCLAIMER: I haven't ran through this setup from scratch yet. If you do, any feedback is greatly appreciated. If you run into any issues, check out [[Troubleshooting]].
+DISCLAIMER: I haven't ran through this setup from scratch yet. If you do, any feedback is greatly appreciated. If you run into any issues, check out, you may find something useful in [nvtrev2's wiki](https://github.com/trevorhauter/nvtrev2/wiki)
 
 ### Prerequisites
 #### macOS
