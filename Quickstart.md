@@ -1,5 +1,5 @@
-## Install pokemon color scripts [essential]
-https://gitlab.com/phoneybadger/pokemon-colorscripts
+### 1. Install pokemon color scripts [essential]
+
 
 NOTE: I make a `~/.packages` directory for things like this that I manually install, but you can install this wherever you like.
 ```sh
@@ -8,6 +8,11 @@ git clone https://gitlab.com/phoneybadger/pokemon-colorscripts
 cd pokemon-colorscripts
 sudo ./install.sh
 ```
-## Install fd [finder]
+https://gitlab.com/phoneybadger/pokemon-colorscripts
+
+
+### 2. Install fd [finder]
+```sh
 brew install fd
+```
 https://github.com/sharkdp/fd
