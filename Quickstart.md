@@ -8,3 +8,6 @@ git clone https://gitlab.com/phoneybadger/pokemon-colorscripts
 cd pokemon-colorscripts
 sudo ./install.sh
 ```
+## Install fd [finder]
+brew install fd
+https://github.com/sharkdp/fd
