@@ -56,7 +56,19 @@ Here are custom, or just helpful keybindings to know for this config.
 - `<leader>uC` - Colorschemes
 
 #### LSP
-- `<leader>
-- `<leader>
-- `<leader>
-- `<leader>
+- `gd` - Goto definition
+- `gD` - Goto declaration
+- `gr` - References
+- `gI` - Goto implementation
+- `gy` - Goto type definition
+- `<leader>ss` - LSP Symbols
+- `<leader>sS` - LSP Workspace Symbols
+
+#### Other
+- `<leader>z` - Toggle zen mode
+- `<leaderZ` - Toggle zen + zoom
+- `<leader>.` - Toggle scratch buffer
+- `<leader>S` - Select scratch buffer
+- `<leader>n` - Show notification history
+- `<leader>bd` - Delete buffer
+- `
