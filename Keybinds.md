@@ -50,6 +50,9 @@ This plugin is a bit weird. Read the README.md for more context
 - `gc` - Toggle comment
 - `gcc` Toggle commont on the current line
 
+## [nvim-spectre](https://github.com/nvim-pack/nvim-spectre)
+- `<leader>R` Start a project wide find/replace
+
 ## [snacks.nvim](https://github.com/folke/snacks.nvim)
 #### Project & general navigation
 - `<leader><space>` - Smart find files
