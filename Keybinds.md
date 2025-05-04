@@ -30,3 +30,8 @@ Here are custom, or just helpful keybindings to know for this config.
 - `<leader>
 - `<leader>
 - `<leader>
+- `<leader>
+- `<leader>
+- `<leader>
+- `<leader>
+- `<leader>
