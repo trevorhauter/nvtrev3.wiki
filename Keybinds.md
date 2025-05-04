@@ -53,6 +53,9 @@ This plugin is a bit weird. Read the README.md for more context
 ## [nvim-spectre](https://github.com/nvim-pack/nvim-spectre)
 - `<leader>R` Start a project wide find/replace
 
+## [nvim-treesitter-context](https://github.com/nvim-treesitter/nvim-treesitter-context)
+- `ctrl-a` - Toggles treesitter contex
+
 ## [snacks.nvim](https://github.com/folke/snacks.nvim)
 #### Project & general navigation
 - `<leader><space>` - Smart find files
