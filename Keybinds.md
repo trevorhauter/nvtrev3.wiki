@@ -3,6 +3,15 @@ Here are custom, or just helpful keybindings to know for this config.
 ## Custom bindings
 - `(visual mode) ctrl j` Move the current selected line(s) down
 - `(visual mode) ctrl k` Move the current selected line(s) up  
+- `<leader>es` Disable eslint and autoformat on save
+
+## [blink](https://github.com/Saghen/blink.cmp)
+- `<Ctrl-y>` Confirms selection.
+- `<Ctrl-e>` Cancel the completion.
+- `<Down>` Navigate to the next item on the list.
+- `<Up>` Navigate to previous item on the list.
+- `<Ctrl-n>` Go to the next item in the completion menu, or trigger completion menu.
+- `<Ctrl-p>` Go to the previous item in the completion menu, or trigger completion menu.
 
 ## [gitsigns](https://github.com/lewis6991/gitsigns.nvim) 
 For more context, [go to the gitsigns wiki](https://github.com/lewis6991/gitsigns.nvim?tab=readme-ov-file#keymaps)
