@@ -135,3 +135,9 @@ This plugin is a bit weird. Read the README.md for more context
 
 ## [toggleterm.nvim](https://github.com/akinsho/toggleterm.nvim)
 - `ctrl+g` - opens a terminal right inside neovim!
+
+## [vim-surround](https://github.com/tpope/vim-surround)
+NOTE: vim surround bindings `s` & `S` have been rebound to `rs` & `rS` for `leap.nvim` compatibility
+You're better off reading the README on the repo to get started. 
+
+
