@@ -75,3 +75,4 @@ Here are custom, or just helpful keybindings to know for this config.
 - `<leader>un` - Dismiss all notifications
 - `]]` - Next reference
 - `[[` - Prev reference
+- `<leader>N` - Neovim news
