@@ -2,4 +2,6 @@
 https://gitlab.com/phoneybadger/pokemon-colorscripts
 
 I make a `~/.packages` directory for things like this that I manually install
-`cd ~/.packages && git clone https://gitlab.com/phoneybadger/pokemon-colorscripts`
+```sh
+cd ~/.packages && git clone https://gitlab.com/phoneybadger/pokemon-colorscripts
+```
