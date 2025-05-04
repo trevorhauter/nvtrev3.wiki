@@ -71,4 +71,7 @@ Here are custom, or just helpful keybindings to know for this config.
 - `<leader>S` - Select scratch buffer
 - `<leader>n` - Show notification history
 - `<leader>bd` - Delete buffer
-- `
+- `<leader>cR` - Rename file
+- `<leader>un` - Dismiss all notifications
+- `]]` - Next reference
+- `[[` - Prev reference
