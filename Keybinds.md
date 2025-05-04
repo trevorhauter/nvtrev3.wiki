@@ -4,6 +4,24 @@ Here are custom, or just helpful keybindings to know for this config.
 - `(visual mode) ctrl j` Move the current selected line(s) down
 - `(visual mode) ctrl k` Move the current selected line(s) up  
 
+## [gitsigns](https://github.com/lewis6991/gitsigns.nvim) 
+For more context, [go to the gitsigns wiki](https://github.com/lewis6991/gitsigns.nvim?tab=readme-ov-file#keymaps)
+- `]c` Next hunk
+- `[c` Prev hunk
+- `<leader>hs` Stage hunk
+- `<leader>hr` Reset hunk
+- `<leader>hs` Stage the highlighted section of the hunk
+- `<leader>hr` Reset the highlighted section of the hunk
+- `<leader>hS` Stage all the hunks in the current buffer
+- `<leader>hu` Undoes the staging of the hunks in the current buffer
+- `<leader>hR` Resets all of the changes in the current buffer (git restore essentially)
+- `<leader>hp` Preview the diff of the current hunk
+- `<leader>hb` View detailed blame of current line
+- `<leader>tb` View the git blame of the current line
+- `<leader>hd` Show the vimdiff of the current line
+- `<leader>hD` Show the vimdiff of the last commit
+- `<leader>td` Shows deleted lines (toggle on/off)
+
 ## [snacks.nvim](https://github.com/folke/snacks.nvim)
 #### Project & general navigation
 - `<leader><space>` - Smart find files
