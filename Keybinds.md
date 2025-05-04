@@ -45,6 +45,11 @@ For more context, [go to the gitsigns wiki](https://github.com/lewis6991/gitsign
 - `s` - Initiate a search forward
 - `S` - Initiate a search backwards
 
+## [mini.comment](https://github.com/echasnovski/mini.comment)
+This plugin is a bit weird. Read the README.md for more context
+- `gc` - Toggle comment
+- `gcc` Toggle commont on the current line
+
 ## [snacks.nvim](https://github.com/folke/snacks.nvim)
 #### Project & general navigation
 - `<leader><space>` - Smart find files
