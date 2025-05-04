@@ -5,6 +5,20 @@ Here are custom, or just helpful keybindings to know for this config.
 - `(visual mode) ctrl k` Move the current selected line(s) up  
 - `<leader>es` Disable eslint and autoformat on save
 
+## General bindings 
+Regular vim bindings that are lesser known (to me)
+- `dit` Delete the text inside a pair of html tags (TODO: Does this require vim surround?)
+- `zc` Close the fold under the cursor.
+- `zo` Open the fold under the cursor.
+- `zM` Close all folds in the buffer.
+- `zR` Open all folds in the buffer.
+- `[m` Previous method start
+- `[M` Previous method end
+- `J` joins to pieces of text that are highlighted
+- `ctrl-o` in insert mode allows you to do a motion like `ctrl-o + $` in order to quickly get to the end of the line in insert mode. Can obviously be used with many other key bindings.
+- `ctrl-o` in normal mode jumps you back to where you just were
+- `ctrl-i` in normal mode jumps you forward to where you just jumped back from
+
 ## [blink](https://github.com/Saghen/blink.cmp)
 - `<Ctrl-y>` Confirms selection.
 - `<Ctrl-e>` Cancel the completion.
