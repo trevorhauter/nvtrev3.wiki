@@ -1,7 +1,10 @@
 ## Install pokemon color scripts [essential]
 https://gitlab.com/phoneybadger/pokemon-colorscripts
 
-I make a `~/.packages` directory for things like this that I manually install
+NOTE: I make a `~/.packages` directory for things like this that I manually install, but you can install this wherever you like.
 ```sh
-cd ~/.packages && git clone https://gitlab.com/phoneybadger/pokemon-colorscripts
+# Download the package
+git clone https://gitlab.com/phoneybadger/pokemon-colorscripts
+cd pokemon-colorscripts
+sudo ./install.sh
 ```
