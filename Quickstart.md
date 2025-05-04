@@ -1,6 +1,93 @@
-### 1. Install pokemon color scripts [essential]
+# Quickstart tutorial for nvtrev3
+DISCLAIMER: I haven't ran through this setup from scratch yet. If you do, any feedback is greatly appreciated. If you run into any issues, check out [[Troubleshooting]].
+
+### Prerequisites
+#### macOS
+- [brew](https://brew.sh/)
+
+## 1. Install NeoVim
+#### Linux
+```
+sudo apt-get install neovim
+```
+- [Neovim docs [Debian]](https://github.com/neovim/neovim/blob/master/INSTALL.md#debian)
+#### macOS
+```
+brew install neovim
+```
+- [Neovim docs [macOS]](https://github.com/neovim/neovim/blob/master/INSTALL.md#homebrew-on-macos-or-linux)
 
 
+## 2. Clone the repo
+Create a directory for nvtrev2, cd into it, and clone this repo there
+```
+mkdir ~/.config/nvim # This is where the neovim configuration lives by default
+cd ~/.config/nvim
+git clone $URL . # This clones our project into the directory without the project folder
+```
+
+
+## 3. Install nerd fonts
+#### Linux
+- https://www.nerdfonts.com/font-downloads
+- Linux (Ubuntu specifically)
+    - Install nerd font https://www.nerdfonts.com/font-downloads (I used UbuntuMono)
+    - Copy the file into your fonts folder
+        - `cp ~Downloads/UbuntuMono.zip ~/.local/share/fonts/`
+        - If the directory doesn't exist... `mkdir ~/.local/share/fonts`
+        - Unzip the file... `unzip ~/.local/share/fonts/UbuntuMono.zip`
+    - https://bytexd.com/how-to-install-nerd-fonts-on-linux/
+    - Update your terminal to use the new font!
+#### macOS
+```
+brew install --cask font-ubuntu-mono-nerd-font
+```
+- NOTE: You can use whatever font you want, but I recommend a mono font (especially if you're using iterm2)
+
+You will want to update your terminal to use the newly downloaded font.
+     
+     
+## 4. Install gnu-sed
+This is required to use [nvim-spectre](https://github.com/nvim-pack/nvim-spectre) (search/replace)
+#### Linux
+Might not need to do this
+
+#### macOS
+```
+brew install gnu-sed
+```
+Read more: https://formulae.brew.sh/formula/gnu-sed#default
+
+
+## 5. Install fd
+Finder used in [snacks.nvim.explorer](https://github.com/folke/snacks.nvim/blob/main/docs/explorer.md)
+```sh
+brew install fd
+```
+Read more: https://github.com/sharkdp/fd
+
+
+## 6. [optional] Install black (python autoformatter)
+```
+pip install black # you will need to install python if it isn't already installed
+```
+
+
+## 7. [optional] Install StyLua
+#### macOS
+```sh
+brew install stylua
+```
+
+
+## 8. [optional] Install clang-format
+#### macOS
+```sh
+brew install clang-format
+```
+
+
+## 9. [essential] Install pokemon color scripts 
 NOTE: I make a `~/.packages` directory for things like this that I manually install, but you can install this wherever you like.
 ```sh
 # Download the package
@@ -9,10 +96,3 @@ cd pokemon-colorscripts
 sudo ./install.sh
 ```
 https://gitlab.com/phoneybadger/pokemon-colorscripts
-
-
-### 2. Install fd [finder]
-```sh
-brew install fd
-```
-https://github.com/sharkdp/fd
