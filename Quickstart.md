@@ -59,35 +59,27 @@ brew install gnu-sed
 Read more: https://formulae.brew.sh/formula/gnu-sed#default
 
 
-## 5. Install fd
-Finder used in [snacks.nvim.explorer](https://github.com/folke/snacks.nvim/blob/main/docs/explorer.md)
-```sh
-brew install fd
-```
-Read more: https://github.com/sharkdp/fd
-
-
-## 6. [optional] Install black (python autoformatter)
+## 5. [optional] Install black (python autoformatter)
 ```
 pip install black # you will need to install python if it isn't already installed
 ```
 
 
-## 7. [optional] Install StyLua
+## 6. [optional] Install StyLua
 #### macOS
 ```sh
 brew install stylua
 ```
 
 
-## 8. [optional] Install clang-format
+## 7. [optional] Install clang-format
 #### macOS
 ```sh
 brew install clang-format
 ```
 
 
-## 9. [essential] Install pokemon color scripts 
+## 8. [essential] Install pokemon color scripts 
 NOTE: I make a `~/.packages` directory for things like this that I manually install, but you can install this wherever you like.
 ```sh
 # Download the package
