@@ -14,19 +14,11 @@ First, perform a grep search of a string, e.g. `function` (view [[Keybinds]] pag
 Source: [3]
 
 ### 2. Search for a string inside multiple file types
-- Perform a grep search for a string (e.g. `function`)
 - In the same search bar that appears, add some text to specify file types like so `-- -g={*.cpp,*.hpp}`
 - Your entire search string should read `function -- -g={*.cpp,*.hpp}`
 - Your results should be filtered to only include files ending in the specified endings that contain the word `function`
 
 Source: [3]
-
-### 3. Search for a string inside any file except specified type
-- Perform a grep search for a string (e.g. `function`)
-- Then press <C-g>, this toggles live mode. Your search filter will switch.
-- You can now use matcher syntax, so type something like `file:lua$`
-- You'll now see lua results containing function
-- Press <C-G> again to change the search filter, while the filename will also still be used
 
 #### References:
 1. https://github.com/folke/snacks.nvim/blob/main/docs/picker.md#-features
