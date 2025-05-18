@@ -81,6 +81,7 @@ This plugin is a bit weird. Read the README.md for more context
 - `<leader>e` - File explorer
 
 #### Finders
+NOTE: For more information on how to use snacks finder, read [[How to get the most out of snacks.picker]]
 - `<leader>fb` - Find buffers (not sure how this differs from above)
 - `<leader>fc` - Find config file
 - `<leader>ff` - Find files
