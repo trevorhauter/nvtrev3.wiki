@@ -7,12 +7,12 @@ DISCLAIMER: I haven't ran through this setup from scratch yet. If you do, any fe
 
 ## 1. Install NeoVim
 #### Linux
-```
+```sh
 sudo apt-get install neovim
 ```
 - [Neovim docs [Debian]](https://github.com/neovim/neovim/blob/master/INSTALL.md#debian)
 #### macOS
-```
+```sh
 brew install neovim
 ```
 - [Neovim docs [macOS]](https://github.com/neovim/neovim/blob/master/INSTALL.md#homebrew-on-macos-or-linux)
@@ -20,7 +20,7 @@ brew install neovim
 
 ## 2. Clone the repo
 Create a directory for nvtrev2, cd into it, and clone this repo there
-```
+```sh
 mkdir ~/.config/nvim # This is where the neovim configuration lives by default
 cd ~/.config/nvim
 git clone $URL . # This clones our project into the directory without the project folder
@@ -39,7 +39,7 @@ git clone $URL . # This clones our project into the directory without the projec
     - https://bytexd.com/how-to-install-nerd-fonts-on-linux/
     - Update your terminal to use the new font!
 #### macOS
-```
+```sh
 brew install --cask font-ubuntu-mono-nerd-font
 ```
 - NOTE: You can use whatever font you want, but I recommend a mono font (especially if you're using iterm2)
@@ -53,33 +53,40 @@ This is required to use [nvim-spectre](https://github.com/nvim-pack/nvim-spectre
 Might not need to do this
 
 #### macOS
-```
+```sh
 brew install gnu-sed
 ```
 Read more: https://formulae.brew.sh/formula/gnu-sed#default
 
-
-## 5. [optional] Install black (python autoformatter)
+## 5. Install luarocks
+Used for https://github.com/nvim-neorg/neorg
+#### macOS
+```sh
+brew install luarocks
 ```
+
+
+## 6. [optional] Install black (python autoformatter)
+```sh
 pip install black # you will need to install python if it isn't already installed
 ```
 
 
-## 6. [optional] Install StyLua
+## 7. [optional] Install StyLua
 #### macOS
 ```sh
 brew install stylua
 ```
 
 
-## 7. [optional] Install clang-format
+## 8. [optional] Install clang-format
 #### macOS
 ```sh
 brew install clang-format
 ```
 
 
-## 8. [essential] Install pokemon color scripts 
+## 9. [essential] Install pokemon color scripts 
 NOTE: I make a `~/.packages` directory for things like this that I manually install, but you can install this wherever you like.
 ```sh
 # Download the package
