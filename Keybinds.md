@@ -65,6 +65,9 @@ This plugin is a bit weird. Read the README.md for more context
 - `gc` - Toggle comment
 - `gcc` - Toggle commont on the current line
 
+## [neorg](https://github.com/nvim-neorg/neorg)
+- `:neorg <tab>` - Exposes the available options for opening neorg
+
 ## [nvim-spectre](https://github.com/nvim-pack/nvim-spectre)
 - `<leader>R` - Start a project wide find/replace
 
