@@ -40,7 +40,7 @@ git clone $URL . # This clones our project into the directory without the projec
     - Update your terminal to use the new font!
 #### macOS
 ```sh
-brew install --cask font-ubuntu-mono-nerd-font
+brew install --cask font-jetbrains-mono-nerd-font
 ```
 - NOTE: You can use whatever font you want, but I recommend a mono font (especially if you're using iterm2)
 
