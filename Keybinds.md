@@ -83,8 +83,6 @@ NOTE: For more information on how to use snacks finder, read [[How to get the mo
 - `<leader>,` - Find buffers
 - `<leader>/` - Grep search
 - `<leader>:` - Command history
-- `<leader>n` - Notification history
-- `<leader>e` - File explorer
 
 #### Finders
 - `<leader>fb` - Find buffers (not sure how this differs from above)
