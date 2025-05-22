@@ -60,6 +60,7 @@ Read more: https://formulae.brew.sh/formula/gnu-sed#default
 
 ## 5. Install luarocks
 Used for https://github.com/nvim-neorg/neorg
+neorg troubleshooting: https://github.com/nvim-neorg/neorg/wiki/Dependencies#macos-cc-toolchain-often-outdated
 #### macOS
 ```sh
 brew install luarocks
