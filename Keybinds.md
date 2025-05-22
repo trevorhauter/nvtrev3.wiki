@@ -63,7 +63,7 @@ For more context, [go to the gitsigns wiki](https://github.com/lewis6991/gitsign
 ## [mini.comment](https://github.com/echasnovski/mini.comment)
 This plugin is a bit weird. Read the README.md for more context
 - `gc` - Toggle comment
-- `gcc` - Toggle commont on the current line
+- `gcc` - Toggle comment on the current line
 
 ## [neorg](https://github.com/nvim-neorg/neorg)
 Read the tutorial for more information: https://github.com/nvim-neorg/neorg/wiki/Tutorial
