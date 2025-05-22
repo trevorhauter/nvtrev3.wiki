@@ -66,6 +66,7 @@ This plugin is a bit weird. Read the README.md for more context
 - `gcc` - Toggle commont on the current line
 
 ## [neorg](https://github.com/nvim-neorg/neorg)
+Read the tutorial for more information: https://github.com/nvim-neorg/neorg/wiki/Tutorial
 - `:neorg <tab>` - Exposes the available options for opening neorg
 
 ## [nvim-spectre](https://github.com/nvim-pack/nvim-spectre)
