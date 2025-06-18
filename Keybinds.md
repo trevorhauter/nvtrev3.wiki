@@ -153,7 +153,8 @@ NOTE: For more information on how to use snacks finder, read [[How to get the mo
 - `<leader>N` - Neovim news
 
 ## [toggleterm.nvim](https://github.com/akinsho/toggleterm.nvim)
-- `ctrl+g` - opens a terminal right inside neovim!
+- `ctrl+/` - opens a terminal right inside neovim!
+- `ctrl+\+n` - enters normal mode in the terminal so you can scroll around
 
 ## [vim-surround](https://github.com/tpope/vim-surround)
 NOTE: vim surround bindings `s` & `S` have been rebound to `rs` & `rS` for `leap.nvim` compatibility
