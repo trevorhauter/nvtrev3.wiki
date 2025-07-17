@@ -91,6 +91,8 @@ NOTE: For more information on how to use snacks finder, read [[How to get the mo
 - `<leader>fg` - Find git files
 - `<leader>fp` - Find projects
 - `<leader>fr` - Find recent
+- `<S-Up` - (while in finder) Search up through search history
+- `<S-Down` - (while in finder) Search down through search history
 
 #### Git (may be missing lazygit... Not sure if it matters)
 - `<leader>gb` - Git branches
