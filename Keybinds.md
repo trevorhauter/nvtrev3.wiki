@@ -4,6 +4,7 @@ Here are custom, or just helpful keybindings to know for this config.
 - `(visual mode) ctrl j` - Move the current selected line(s) down
 - `(visual mode) ctrl k` - Move the current selected line(s) up  
 - `<leader>es` - Disable eslint and autoformat on save
+- `<leader>dd` - View LSP diagnostics for the current line in a floating window
 
 ## General bindings 
 Regular vim bindings that are lesser known (to me)
