@@ -87,7 +87,7 @@ NOTE: For more information on how to use snacks finder, read [[How to get the mo
 - `<leader>fb` - Find buffers (not sure how this differs from above)
 - `<leader>fc` - Find config file
 - `<leader>ff` - Find files
-- `<leader>ff` - Find hidden files
+- `<leader>ff` - Find files (including hidden files)
 - `<leader>fg` - Find git files
 - `<leader>fp` - Find projects
 - `<leader>fr` - Find recent
