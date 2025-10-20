@@ -29,6 +29,9 @@ Regular vim bindings that are lesser known (to me)
 - `<Ctrl-n>` - Go to the next item in the completion menu, or trigger completion menu.
 - `<Ctrl-p>` - Go to the previous item in the completion menu, or trigger completion menu.
 
+## [dartboard](https://github.com/markgandolfo/dartboard.nvim)
+- TODO: Add maps
+
 ## [gitportal](https://github.com/trevorhauter/gitportal.nvim)
 - `<leader>gp` - Open the current file in your browser.
 - `<leader>gc` - Copy the files current link to your clipboard
@@ -51,11 +54,6 @@ For more context, [go to the gitsigns wiki](https://github.com/lewis6991/gitsign
 - `<leader>hd` - Show the vimdiff of the current line
 - `<leader>hD` - Show the vimdiff of the last commit
 - `<leader>td` - Shows deleted lines (toggle on/off)
-
-## [harpoon.nvim](https://github.com/ThePrimeagen/harpoon)
-- `<leader>a` - "Adds" a file to harpoon (Used for quickly switching between files)
-- `ctrl+j` - Pulls up the harpoon menu, allowing you to select the file you just added (or others that were added)
-- `ctrl+h` - Clears the harpoon list
 
 ## [leap.nvim](https://github.com/ggandor/leap.nvim)
 - `s` - Initiate a search forward
