@@ -6,7 +6,7 @@ This goes over how to filter down the results when performing a grep search.
 First, perform a grep search of a string, e.g. `function` (view [[Keybinds]] page for specific binding). Then, you can filter those results further by doing the following...
 
 #### Narrow results down to include or exclude a particular file type
-- Press <C-g>, this toggles live mode. Your search filter will switch.
+- Press `<C-g>`, this toggles live mode. Your search filter will switch.
 - You can now use matcher syntax, so type something like `file:lua$`
 - You'll now see lua results containing function, alternatively, you could do `file:!lua$` to exclude lua files.
 - Press <C-G> again to change the search filter, while the filename will also still be used
