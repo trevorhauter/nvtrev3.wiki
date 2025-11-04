@@ -19,6 +19,7 @@ Regular vim bindings that are lesser known (to me)
 - `ctrl-o` - in insert mode allows you to do a motion like `ctrl-o + $` in order to quickly get to the end of the line in insert mode. Can obviously be used with many other key bindings.
 - `ctrl-o` - in normal mode jumps you back to where you just were
 - `ctrl-i` - in normal mode jumps you forward to where you just jumped back from
+- `ctrl-^` - in normal mode, jump to the last file you were editing
 - `#` - Search the current highlighted word in the current buffer
 
 ## [blink](https://github.com/Saghen/blink.cmp)
