@@ -69,7 +69,10 @@ brew install gnu-sed
 ```
 Read more: https://formulae.brew.sh/formula/gnu-sed#default
 
-## 6. Install luarocks
+## 6. Install ripgrep
+https://github.com/BurntSushi/ripgrep?tab=readme-ov-file#installation
+
+## 7. Install luarocks
 Used for https://github.com/nvim-neorg/neorg
 neorg troubleshooting: https://github.com/nvim-neorg/neorg/wiki/Dependencies#macos-cc-toolchain-often-outdated
 #### macOS
@@ -77,21 +80,20 @@ neorg troubleshooting: https://github.com/nvim-neorg/neorg/wiki/Dependencies#mac
 brew install luarocks
 ```
 
-
-## 7. [optional] Install black (python autoformatter)
+## 8. [optional] Install black (python autoformatter)
 ```sh
 pip install black # you will need to install python if it isn't already installed
 ```
 
 
-## 8. [optional] Install StyLua
+## 9. [optional] Install StyLua
 #### macOS
 ```sh
 brew install stylua
 ```
 
 
-## 9. [optional] Install clang-format
+## 10. [optional] Install clang-format
 #### macOS
 ```sh
 brew install clang-format
