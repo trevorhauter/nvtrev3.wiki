@@ -46,8 +46,19 @@ brew install --cask font-jetbrains-mono-nerd-font
 
 You will want to update your terminal to use the newly downloaded font.
      
-     
-## 4. Install gnu-sed
+## 4. Install NPM (package manager) (used for LSP installation)
+#### Linux
+??? Need to fill this part out.
+
+#### macOS
+
+```sh
+brew install node
+```
+
+[Read more about node-js with homebrew on mac](https://changelog.com/posts/install-node-js-with-homebrew-on-os-x) 
+
+## 5. Install gnu-sed
 This is required to use [nvim-spectre](https://github.com/nvim-pack/nvim-spectre) (search/replace)
 #### Linux
 Might not need to do this
@@ -58,7 +69,7 @@ brew install gnu-sed
 ```
 Read more: https://formulae.brew.sh/formula/gnu-sed#default
 
-## 5. Install luarocks
+## 6. Install luarocks
 Used for https://github.com/nvim-neorg/neorg
 neorg troubleshooting: https://github.com/nvim-neorg/neorg/wiki/Dependencies#macos-cc-toolchain-often-outdated
 #### macOS
@@ -67,20 +78,20 @@ brew install luarocks
 ```
 
 
-## 6. [optional] Install black (python autoformatter)
+## 7. [optional] Install black (python autoformatter)
 ```sh
 pip install black # you will need to install python if it isn't already installed
 ```
 
 
-## 7. [optional] Install StyLua
+## 8. [optional] Install StyLua
 #### macOS
 ```sh
 brew install stylua
 ```
 
 
-## 8. [optional] Install clang-format
+## 9. [optional] Install clang-format
 #### macOS
 ```sh
 brew install clang-format
