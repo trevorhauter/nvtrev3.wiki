@@ -58,7 +58,12 @@ brew install node
 
 [Read more about node-js with homebrew on mac](https://changelog.com/posts/install-node-js-with-homebrew-on-os-x) 
 
-## 5. Install gnu-sed
+## 5. Install treesitter globally
+```sh
+npm install -g tree-sitter-cli
+```
+
+## 6. Install gnu-sed
 This is required to use [nvim-spectre](https://github.com/nvim-pack/nvim-spectre) (search/replace)
 #### Linux
 Might not need to do this
@@ -69,22 +74,13 @@ brew install gnu-sed
 ```
 Read more: https://formulae.brew.sh/formula/gnu-sed#default
 
-## 6. Install ripgrep
+## 7. Install ripgrep
 https://github.com/BurntSushi/ripgrep?tab=readme-ov-file#installation
-
-## 7. Install luarocks
-Used for https://github.com/nvim-neorg/neorg
-neorg troubleshooting: https://github.com/nvim-neorg/neorg/wiki/Dependencies#macos-cc-toolchain-often-outdated
-#### macOS
-```sh
-brew install luarocks
-```
 
 ## 8. [optional] Install black (python autoformatter)
 ```sh
 pip install black # you will need to install python if it isn't already installed
 ```
-
 
 ## 9. [optional] Install StyLua
 #### macOS
