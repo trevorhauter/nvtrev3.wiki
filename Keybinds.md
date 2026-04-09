@@ -31,7 +31,10 @@ Regular vim bindings that are lesser known (to me)
 - `<Ctrl-p>` - Go to the previous item in the completion menu, or trigger completion menu.
 
 ## [dartboard](https://github.com/markgandolfo/dartboard.nvim)
-- TODO: Add maps
+- `<leader>da` - Add/mark current file from dartboard
+- `<leader>dr` - Remove/unmark the current file from dartboard
+- `<leader>dl` - Show marked files in telescope
+- `<leader>dc` - Clear/unmark all files from dartboard
 
 ## [gitportal](https://github.com/trevorhauter/gitportal.nvim)
 - `<leader>gp` - Open the current file in your browser.
@@ -57,8 +60,8 @@ For more context, [go to the gitsigns wiki](https://github.com/lewis6991/gitsign
 - `<leader>td` - Shows deleted lines (toggle on/off)
 
 ## [leap.nvim](https://github.com/ggandor/leap.nvim)
-- `s` - Initiate a search forward
-- `S` - Initiate a search backwards
+- `s` - Initiate a search in the current tab
+- `S` - Initiate a search across all tabs
 
 ## [mini.comment](https://github.com/echasnovski/mini.comment)
 This plugin is a bit weird. Read the README.md for more context
