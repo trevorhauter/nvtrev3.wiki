@@ -28,6 +28,9 @@ git clone $URL . # This clones our project into the directory without the projec
 
 
 ## 3. Install nerd fonts
+### Note: You do not have to do this
+I'm pretty sure I conflated font setup with neovim configuration but it's terminal specific. I'm just not removing it until I have a different repo for my terminal config 
+
 #### Linux
 - https://www.nerdfonts.com/font-downloads
 - Linux (Ubuntu specifically)
