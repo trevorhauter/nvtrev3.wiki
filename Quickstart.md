@@ -103,9 +103,16 @@ Only necessary if writing C/C++
 brew install clang-format
 ```
 
-## 11. [option] Install [eslint_d](https://github.com/mantoni/eslint_d.js/)
+## 11. [optional] Install [eslint_d](https://github.com/mantoni/eslint_d.js/)
 Only necessary if writing JS/TS/TSX/JSX
 This is used to autoformat w/ eslint on save in tandem w/ [conform.nvim](https://github.com/stevearc/conform.nvim).
 ```sh
 npm i -g eslint_d
+```
+
+## 12. [optional] Install [w3m](https://w3m.sourceforge.net/)
+Only necessary if using [zeal.nvim](https://github.com/paradoxical-dev/zeal.nvim)
+#### macOS
+```sh
+brew install w3m
 ```
