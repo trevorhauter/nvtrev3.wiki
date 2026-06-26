@@ -98,3 +98,9 @@ brew install stylua
 ```sh
 brew install clang-format
 ```
+
+## 11. [option] Install [eslint_d](https://github.com/mantoni/eslint_d.js/)
+This is used to autoformat w/ eslint on save in tandem w/ [conform.nvim](https://github.com/stevearc/conform.nvim).
+```sh
+npm i -g eslint_d
+```
