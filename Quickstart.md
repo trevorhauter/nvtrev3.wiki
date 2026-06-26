@@ -79,14 +79,17 @@ brew install gnu-sed
 Read more: https://formulae.brew.sh/formula/gnu-sed#default
 
 ## 7. Install ripgrep
+Used for [snacks.picker](https://github.com/folke/snacks.nvim/blob/main/docs/picker.md)
 https://github.com/BurntSushi/ripgrep?tab=readme-ov-file#installation
 
 ## 8. [optional] Install black (python autoformatter)
+Only necessary if writing Python
 ```sh
 pip install black # you will need to install python if it isn't already installed
 ```
 
 ## 9. [optional] Install StyLua
+Only necessary if writing lua
 #### macOS
 ```sh
 brew install stylua
@@ -94,12 +97,14 @@ brew install stylua
 
 
 ## 10. [optional] Install clang-format
+Only necessary if writing C/C++
 #### macOS
 ```sh
 brew install clang-format
 ```
 
 ## 11. [option] Install [eslint_d](https://github.com/mantoni/eslint_d.js/)
+Only necessary if writing JS/TS/TSX/JSX
 This is used to autoformat w/ eslint on save in tandem w/ [conform.nvim](https://github.com/stevearc/conform.nvim).
 ```sh
 npm i -g eslint_d
