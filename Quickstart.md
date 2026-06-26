@@ -110,9 +110,8 @@ This is used to autoformat w/ eslint on save in tandem w/ [conform.nvim](https:/
 npm i -g eslint_d
 ```
 
-## 12. [optional] If using [zeal.nvim](https://github.com/paradoxical-dev/zeal.nvim)
-
-- Install [ZealDocs](https://zealdocs.org/download.html)
+## 12. [optional] Install w3m 
+Only necessary if using [zeal.nvim](https://github.com/paradoxical-dev/zeal.nvim)
 
 - Install [w3m](https://w3m.sourceforge.net/)
 
